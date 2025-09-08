@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost and Found Blog</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Lost and Found Blog</h1>
+        <nav>
+            <ul>
+                <li><a href="#post-item">Post Item</a></li>
+                <li><a href="#user-profile">User Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="post-item">
+            <h2>Post a Lost or Found Item</h2>
+            <form id="post-form">
+                <input type="text" placeholder="Item Name" required>
+                <textarea placeholder="Description" required></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+        <section id="user-profile">
+            <h2>User Profile</h2>
+            <div id="profile-info">
+                <img src="assets/profile-default.svg" alt="Profile Picture" id="profile-pic">
+                <h3 id="username">Username</h3>
+                <button id="edit-username">Edit Username</button>
+                <button id="update-profile-pic">Update Profile Picture</button>
+            </div>
+        </section>
+
+        <section id="posts">
+            <h2>Posts</h2>
+            <div id="posts-list">
+                <!-- Posts will be dynamically inserted here -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Lost and Found Blog</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/user.js"></script>
+    <script src="js/posts.js"></script>
+</body>
+</html>
